@@ -22,7 +22,6 @@ export default function SignUp() {
         lastName: "",
         email: "",
         password: "",
-        role: "customer"
     })
     const [loading, setLoading] = useState(false)
     const [error, setError] = useState("")
@@ -61,7 +60,6 @@ export default function SignUp() {
                 name: `${form.firstName.trim()} ${form.lastName.trim()}`,
                 email: form.email,
                 password: form.password,
-                role: form.role
             })
 
             if (data.error) {
